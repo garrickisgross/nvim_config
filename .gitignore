@@ -1,0 +1,10 @@
+# vim swap/backup
+*.swp
+*.swo
+*.tmp
+*~
+# packer artifact (if you ever used packer)
+plugin/packer_compiled.lua
+# optional: keep any local-only secrets out of git
+lua/local.lua
+lua/**/local.lua
